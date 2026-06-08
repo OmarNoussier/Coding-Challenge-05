@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Payroll Processing Toolkit</title>
+
+    <style>
+      body {
+        font-family: Arial;
+        background-color: #f0f0f0;
+        padding: 20px;
+      }
+
+      h1 {
+        color: #333;
+      }
+
+      h2 {
+        color: #333;
+        margin-top: 30px;
+      }
+
+      #testResults {
+        background-color: #fff;
+        border: 1px solid #ccc;
+        padding: 15px;
+        line-height: 1.6;
+        font-size: 16px;
+      }
+
+      table {
+        border-collapse: collapse;
+        width: 100%;
+        background-color: #fff;
+        box-shadow: 0 1px 3px rgba(0, 0, 0, 0.15);
+      }
+
+      th, td {
+        border: 1px solid #ccc;
+        padding: 10px 14px;
+        text-align: left;
+      }
+
+      th {
+        background-color: #333;
+        color: #fff;
+      }
+
+      tr:nth-child(even) {
+        background-color: #f7f7f7;
+      }
+    </style>
+  </head>
+
+  <body>
+    <h1>Payroll Processing Toolkit</h1>
+
+    <h2>Function Tests</h2>
+    <!-- Individual function test results, filled in by cc_5.js -->
+    <p id="testResults"></p>
+
+    <h2>Payroll Report</h2>
+    <!-- Payroll chart is filled in by cc_5.js -->
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Base Pay</th>
+          <th>Overtime Pay</th>
+          <th>Gross Pay</th>
+          <th>Net Pay</th>
+        </tr>
+      </thead>
+      <tbody id="payrollBody"></tbody>
+    </table>
+
+    <!-- This line links my JavaScript file (cc_5.js) to the page -->
+    <script src="cc_5.js"></script>
+  </body>
+</html>
